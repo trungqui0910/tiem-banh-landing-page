@@ -19,12 +19,443 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <!-- 1. Navbar & Hero -->
+    <!-- 1. Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-brand fs-4" href="#">
+          <i class="bi bi-cake2-fill me-1"></i> Tiệm Bánh Nhà Mơ
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link fw-medium" href="#menu">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-medium" href="#danh-gia">Đánh giá</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-medium" href="#dat-hang">Đặt hàng</a>
+            </li>
+            <li class="nav-item mt-2 mt-lg-0">
+              <a class="btn btn-brand rounded-pill px-4" href="tel:0901234567">
+                <i class="bi bi-telephone-fill me-1"></i> 0901 234 567
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <span
+              class="badge bg-warning-subtle text-brand px-3 py-2 rounded-pill mb-3"
+            >
+              Nướng mới mỗi sáng • Ít ngọt
+            </span>
+            <h1 class="display-5 fw-bold lh-sm mb-3">
+              Bánh Ngọt Tươi Mỗi Ngày — Giao Nóng Trong 30 Phút
+            </h1>
+            <p class="lead text-muted mb-4">
+              Nguyên liệu bơ sữa tự nhiên, không chất bảo quản. Phù hợp cho tiệc
+              trà chiều, sinh nhật và quà tặng tinh tế.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#menu" class="btn btn-brand btn-lg rounded-pill px-4"
+                >Xem Menu Ngay</a
+              >
+              <a
+                href="https://zalo.me/0901234567"
+                target="_blank"
+                class="btn btn-outline-dark btn-lg rounded-pill px-4"
+              >
+                <i class="bi bi-chat-dots-fill me-1"></i> Nhắn Zalo Đặt Nhanh
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <img
+              src="images/hero-cake.jpg"
+              alt="Tiệm Bánh Nhà Mơ"
+              class="hero-img rounded-4 shadow"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 2. Điểm nổi bật -->
+    <section class="py-4 bg-white">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-md-4">
+            <div class="p-3">
+              <i class="bi bi-fire fs-1 text-brand"></i>
+              <h5 class="fw-bold mt-2">Nướng Mới Mỗi Ngày</h5>
+              <p class="text-muted mb-0">
+                Cam kết 100% bánh tươi ra lò trong ngày, tuyệt đối không bán
+                bánh qua đêm.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="p-3">
+              <i class="bi bi-heart-fill fs-1 text-brand"></i>
+              <h5 class="fw-bold mt-2">Vị Ngọt Thanh Vừa Phải</h5>
+              <p class="text-muted mb-0">
+                Công thức giảm đường, béo thơm tự nhiên, hợp khẩu vị cả gia
+                đình.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="p-3">
+              <i class="bi bi-truck fs-1 text-brand"></i>
+              <h5 class="fw-bold mt-2">Freeship Bán Kính 3km</h5>
+              <p class="text-muted mb-0">
+                Miễn phí giao hàng cho đơn từ 150.000đ, đóng hộp chống sốc cẩn
+                thận.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 3. Menu & Bảng giá -->
+    <section id="menu" class="py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">Menu Bánh Bán Chạy</h2>
+          <p class="text-muted">
+            Chọn món yêu thích và bấm đặt ngay — tiệm xác nhận đơn trong 5 phút
+          </p>
+        </div>
+        <div class="row g-4">
+          <!-- Món 1 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="card menu-card h-100 shadow-sm">
+              <img
+                src="images/mon-1.jpg"
+                class="card-img-top"
+                alt="Bông lan trứng muối"
+              />
+              <div class="card-body d-flex flex-column">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-2"
+                >
+                  <h5 class="card-title fw-bold mb-0">Bông Lan Trứng Muối</h5>
+                  <span class="fw-bold text-brand">65.000đ</span>
+                </div>
+                <p class="card-text text-muted small flex-grow-1">
+                  Cốt bánh mềm mịn, sốt phô mai béo nhẹ và chà bông đầy đặn.
+                </p>
+                <button
+                  class="btn btn-brand w-100 rounded-pill btn-order"
+                  data-item="Bông Lan Trứng Muối (65.000đ)"
+                >
+                  Đặt món này
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Món 2 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="card menu-card h-100 shadow-sm">
+              <img
+                src="images/mon-2.jpg"
+                class="card-img-top"
+                alt="Tiramisu Cacao"
+              />
+              <div class="card-body d-flex flex-column">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-2"
+                >
+                  <h5 class="card-title fw-bold mb-0">Tiramisu Cacao</h5>
+                  <span class="fw-bold text-brand">55.000đ</span>
+                </div>
+                <p class="card-text text-muted small flex-grow-1">
+                  Kem Mascarpone chuẩn Ý kết hợp hương cà phê rang xay thơm
+                  lừng.
+                </p>
+                <button
+                  class="btn btn-brand w-100 rounded-pill btn-order"
+                  data-item="Tiramisu Cacao (55.000đ)"
+                >
+                  Đặt món này
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Món 3 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="card menu-card h-100 shadow-sm">
+              <img
+                src="images/mon-3.jpg"
+                class="card-img-top"
+                alt="Croissant Bơ Pháp"
+              />
+              <div class="card-body d-flex flex-column">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-2"
+                >
+                  <h5 class="card-title fw-bold mb-0">Croissant Bơ Pháp</h5>
+                  <span class="fw-bold text-brand">40.000đ</span>
+                </div>
+                <p class="card-text text-muted small flex-grow-1">
+                  Vỏ bánh ngàn lớp giòn rụm, ruột xốp thơm mùi bơ lạt cao cấp.
+                </p>
+                <button
+                  class="btn btn-brand w-100 rounded-pill btn-order"
+                  data-item="Croissant Bơ Pháp (40.000đ)"
+                >
+                  Đặt món này
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Món 4 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="card menu-card h-100 shadow-sm">
+              <img
+                src="images/mon-4.jpg"
+                class="card-img-top"
+                alt="Cheesecake Chanh Dây"
+              />
+              <div class="card-body d-flex flex-column">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-2"
+                >
+                  <h5 class="card-title fw-bold mb-0">Cheesecake Chanh Dây</h5>
+                  <span class="fw-bold text-brand">58.000đ</span>
+                </div>
+                <p class="card-text text-muted small flex-grow-1">
+                  Vị chua thanh mát của chanh dây tươi cân bằng lớp kem phô mai
+                  mịn.
+                </p>
+                <button
+                  class="btn btn-brand w-100 rounded-pill btn-order"
+                  data-item="Cheesecake Chanh Dây (58.000đ)"
+                >
+                  Đặt món này
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Món 5 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="card menu-card h-100 shadow-sm">
+              <img
+                src="images/mon-5.jpg"
+                class="card-img-top"
+                alt="Brownie Socola Đen"
+              />
+              <div class="card-body d-flex flex-column">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-2"
+                >
+                  <h5 class="card-title fw-bold mb-0">Brownie Socola Đen</h5>
+                  <span class="fw-bold text-brand">45.000đ</span>
+                </div>
+                <p class="card-text text-muted small flex-grow-1">
+                  Đậm vị socola nguyên chất 70%, kết cấu ẩm dẻo cùng hạt óc chó.
+                </p>
+                <button
+                  class="btn btn-brand w-100 rounded-pill btn-order"
+                  data-item="Brownie Socola Đen (45.000đ)"
+                >
+                  Đặt món này
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Món 6 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="card menu-card h-100 shadow-sm">
+              <img
+                src="images/mon-6.jpg"
+                class="card-img-top"
+                alt="Hộp 6 Bánh Macaron"
+              />
+              <div class="card-body d-flex flex-column">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-2"
+                >
+                  <h5 class="card-title fw-bold mb-0">Hộp 6 Bánh Macaron</h5>
+                  <span class="fw-bold text-brand">110.000đ</span>
+                </div>
+                <p class="card-text text-muted small flex-grow-1">
+                  Mix 6 vị trái cây và trà xanh ít ngọt, đóng hộp quà tặng sang
+                  trọng.
+                </p>
+                <button
+                  class="btn btn-brand w-100 rounded-pill btn-order"
+                  data-item="Hộp 6 Bánh Macaron (110.000đ)"
+                >
+                  Đặt món này
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 4. Đánh giá khách hàng -->
+    <section id="danh-gia" class="py-5 bg-white">
+      <div class="container">
+        <h2 class="fw-bold text-center mb-5">Khách Hàng Nói Gì Về Tiệm?</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="p-4 rounded-4 bg-light h-100">
+              <div class="text-warning mb-2">★★★★★</div>
+              <p class="mb-3">
+                "Bánh bông lan trứng muối rất mềm, sốt không bị ngấy. Mình đặt
+                giao buổi trưa mà chỉ 25 phút đã nhận được."
+              </p>
+              <strong class="small">— Chị Minh Anh (Quận 3)</strong>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="p-4 rounded-4 bg-light h-100">
+              <div class="text-warning mb-2">★★★★★</div>
+              <p class="mb-3">
+                "Tiramisu thơm mùi cà phê rõ, ít ngọt đúng ý người lớn ở nhà.
+                Hộp đóng gói sạch sẽ, mua làm quà rất ổn."
+              </p>
+              <strong class="small">— Anh Quốc Bảo (Quận Bình Thạnh)</strong>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="p-4 rounded-4 bg-light h-100">
+              <div class="text-warning mb-2">★★★★★</div>
+              <p class="mb-3">
+                "Đặt combo trà chiều cho cả văn phòng ai cũng khen Croissant
+                giòn rụm. Sẽ ủng hộ tiệm dài dài!"
+              </p>
+              <strong class="small">— Bạn Thảo Vy (Quận 1)</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 5. Form đặt hàng -->
-    <!-- 6. Footer & Nút Zalo/Gọi nổi -->
+    <section id="dat-hang" class="py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-6">
+            <div class="bg-white p-4 p-md-5 rounded-4 shadow-sm">
+              <h2 class="fw-bold text-center mb-2">Đặt Bánh Nhanh</h2>
+              <p class="text-muted text-center mb-4">
+                Điền thông tin bên dưới, tiệm sẽ gọi xác nhận trong 5 phút
+              </p>
+              <form id="orderForm">
+                <div class="mb-3">
+                  <label class="form-label fw-medium">Họ và tên *</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    name="name"
+                    placeholder="VD: Nguyễn Văn A"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label class="form-label fw-medium"
+                    >Số điện thoại / Zalo *</label
+                  >
+                  <input
+                    type="tel"
+                    class="form-control"
+                    name="phone"
+                    placeholder="VD: 0901234567"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label class="form-label fw-medium">Món muốn đặt *</label>
+                  <input
+                    type="text"
+                    id="selectedItem"
+                    class="form-control"
+                    name="item"
+                    placeholder="VD: 2 Tiramisu Cacao, 1 Croissant"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label class="form-label fw-medium"
+                    >Địa chỉ giao hàng *</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control"
+                    name="address"
+                    placeholder="Số nhà, đường, phường, quận..."
+                    required
+                  />
+                </div>
+                <div class="mb-4">
+                  <label class="form-label fw-medium">Ghi chú thêm</label>
+                  <textarea
+                    class="form-control"
+                    name="note"
+                    rows="2"
+                    placeholder="Giờ giao mong muốn, lời chúc trên hộp bánh..."
+                  ></textarea>
+                </div>
+                <button
+                  type="submit"
+                  class="btn btn-brand btn-lg w-100 rounded-pill"
+                >
+                  Xác Nhận Đặt Hàng
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Footer & Nút liên hệ nổi -->
+    <footer class="bg-dark text-white py-4">
+      <div class="container text-center">
+        <h5 class="fw-bold text-warning mb-2">Tiệm Bánh Nhà Mơ</h5>
+        <p class="small mb-1">
+          Địa chỉ: 123 Đường Hoa Sứ, Quận Phú Nhuận, TP.HCM • Giờ mở cửa: 08:00
+          – 21:00
+        </p>
+        <p class="small text-secondary mb-0">
+          © 2026 Tiệm Bánh Nhà Mơ. Thiết kế bởi Nguyễn Trung Quí.
+        </p>
+      </div>
+    </footer>
+
+    <div class="floating-cta">
+      <a
+        href="https://zalo.me/0866543284"
+        target="_blank"
+        class="btn-zalo"
+        title="Nhắn Zalo"
+      >
+        <i class="bi bi-chat-dots-fill"></i>
+      </a>
+      <a href="tel:0866543284" class="btn-call" title="Gọi ngay">
+        <i class="bi bi-telephone-fill"></i>
+      </a>
+    </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/main.js"></script>
